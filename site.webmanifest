@@ -1,0 +1,13 @@
+{
+  "name": "CJJF Jiu-Jitsu Las Vegas",
+  "short_name": "CJJF LV",
+  "description": "Caveirinha Jiu-Jitsu Family Academy — Brazilian Jiu-Jitsu in North Las Vegas.",
+  "icons": [
+    { "src": "/favicons/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicons/favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#e62229",
+  "background_color": "#0a0a0a",
+  "display": "browser",
+  "start_url": "/"
+}

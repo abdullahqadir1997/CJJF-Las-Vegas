@@ -1,0 +1,5 @@
+# CJJF Las Vegas — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://www.cjjflv.com/sitemap.xml
